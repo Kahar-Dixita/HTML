@@ -1,0 +1,91 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.above {
+    width: 100%;
+    padding-left: 30px;
+    padding-top: 20px;
+}
+
+.two {
+    display: flex;
+    justify-content: stretch;
+}
+.p1{
+    width: 50%;
+    font-size: 19px;
+    line-height: 45px;
+    width: 49%;
+    text-align: justify;
+}
+.form {
+    
+    width: 500px;
+    padding: 20px;
+    border: 1px solid lightgray;
+    box-shadow: 1px 1px 5px 3px gray;
+    background: white;
+    position: absolute;
+    right: 5%;
+    top: 28%;
+    transform: translateY(-50%);
+}
+
+.form input,
+.form textarea {
+    width: 100%;
+    margin-bottom: 10px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background-color: red;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+.para {
+    line-height: 35px;
+    display: block;
+    width: 50%;
+    font-size: 19px;
+    margin-top: 55px;
+    margin-bottom: 20px;
+}
+
+.word {
+    padding-top: 5%;
+}
+
+.footer1 {
+    background-color: red;
+    padding: 60px;
+    display: flex;
+    justify-content: space-between;
+    height: 415px;
+    color: aliceblue;
+    position: relative;
+    z-index: -1; /* Allows form to overlay */
+}
+.q1{
+    width: 26%;
+    margin-left: 10%;
+} 
+.q2{
+    width: 26%;
+    margin-left: 10%;
+}
+.q3{
+    padding-top: 3%;
+    display: flex;
+    width: 26%;
+    margin-left: 10%;
+}
+
